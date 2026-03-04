@@ -1,4 +1,26 @@
+# Python legacy
+.venv/
+__pycache__/
+*.pyc
 
-.venv
-build
+# Build outputs
+build/
+*.o
+*.a
 *.so
+vt_train
+vt_ask
+*.out
+compile_commands.json
+CMakeCache.txt
+CMakeFiles/
+
+# Model/data artifacts
+*.vtlib
+*.vtc
+*.npz
+
+# Editors/OS
+.DS_Store
+*.swp
+*.swo
